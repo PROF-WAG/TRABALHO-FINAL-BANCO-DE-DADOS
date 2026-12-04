@@ -3,8 +3,8 @@ Projeto prático desenvolvido para a disciplina de Banco de Dados. O objetivo fo
 implementar e validar um banco de dados relacional para um e-commerce com suporte a
 transações ACID e consultas analíticas.
 ## Integrantes do Grupo
-* wagner - 20250028197
-* joao pedro - 20250028160
+* Wagner - 20250028197
+* João pedro - 20250028160
 ## Tecnologias Utilizadas
 * **SGBD:** MySQL (phpMyAdmin)
 * **Linguagem de Consulta:** SQL (DDL e DML)
