@@ -1,3 +1,5 @@
+!pip install mysql-connector-python
+
 import mysql.connector
 
 def executar_autoteste():
